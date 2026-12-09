@@ -8,6 +8,10 @@ A PLC ladder logic project for controlling a pump in a tank-fill process, built 
 - **Stop** turns the pump off. It's a normally closed contact, so a broken wire fails safe.
 - **E-stop** cuts power to the pump and keeps it off until released. It's also normally closed.
 
+## Ladder logic
+
+![Ladder logic](rung.png)
+
 ## Inputs and outputs
 
 | Name | Class | Type | Purpose |
@@ -32,7 +36,8 @@ Using the OpenPLC simulator and debugger, with inputs forced to TRUE and FALSE:
 
 ## Files
 
-- **project**: the OpenPLC project file. Open it in OpenPLC Editor to view and run the ladder logic.
+- **project.json**: the OpenPLC project file. Open it in OpenPLC Editor to view and run the ladder logic.
+- **rung.png**: a screenshot of the ladder logic.
 
 ## What I'd change for a real tank
 
